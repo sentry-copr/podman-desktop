@@ -4,7 +4,7 @@
 %global debug_package %{nil}
 
 Name: podman-desktop
-Version: 1.22.1
+Version: 1.27.1
 Release: 0%{?dist}
 Summary: Podman Desktop
 License: ASL 2.0
